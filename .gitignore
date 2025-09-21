@@ -1,0 +1,44 @@
+ai-textarea/.gitignore
+```
+# Composer dependencies
+/vendor/
+
+# Symfony cache and logs
+/var/
+/cache/
+/logs/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# IDE and editor directories/files
+.idea/
+.vscode/
+*.swp
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Node/Yarn (if any frontend assets)
+/node_modules/
+/yarn.lock
+/package-lock.json
+/npm-debug.log
+
+# PHPUnit test output
+/phpunit.xml
+/phpunit.xml.dist
+/build/
+
+# Coverage reports
+/coverage/
+clover.xml
+phpunit-result.xml
+
+# Misc
+*.log
+*.tmp
+*.cache

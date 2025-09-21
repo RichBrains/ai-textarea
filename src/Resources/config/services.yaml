@@ -1,0 +1,23 @@
+services:
+  _defaults:
+    autowire: true
+    autoconfigure: true
+
+  RichBrains\AITextarea\:
+    resource: "../../*"
+    exclude: "../../{DependencyInjection,Resources,Tests}/"
+
+  RichBrains\AITextarea\Controller\:
+    resource: "../../Controller/"
+    tags: ["controller.service_arguments"]
+
+  RichBrains\AITextarea\Form\Type\AITextareaType:
+    tags: ["form.type"]
+
+  RichBrains\AITextarea\Service\TextEnhancer:
+    arguments:
+      $httpClient: "@http_client"
+      $apiKey: "%ai_textarea.api_key%"
+      $model: "%ai_textarea.model%"
+      $baseUrl: "%ai_textarea.base_url%"
+      $systemPrompt: "%ai_textarea.system_prompt%"

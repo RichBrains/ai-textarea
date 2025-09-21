@@ -1,0 +1,17 @@
+{% use "form_div_layout.html.twig" %}
+{% block ai_textarea_widget %}
+    {{- block('textarea_widget') -}}
+    <script>
+        (function(){
+            var el = document.currentScript.previousElementSibling;
+            if (el && el.tagName === 'TEXTAREA') {
+                el.setAttribute('data-ai-enabled', '1');
+                el.setAttribute('data-ai-endpoint', '{{ ai_endpoint|e('js') }}');
+                el.setAttribute('data-ai-csrf', '{{ ai_csrf|e('js') }}');
+                el.setAttribute('data-ai-actions', '{{ ai_actions|json_encode|e('js') }}');
+            }
+        })();
+    </script>
+    <link rel="stylesheet" href="{{ asset('bundles/aitextarea/ai-textarea.css') }}">
+    <script src="{{ asset('bundles/aitextarea/ai-textarea.js') }}"></script>
+{% endblock %}

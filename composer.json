@@ -1,0 +1,28 @@
+{
+  "name": "richbrains/ai-textarea",
+  "description": "AI-powered textarea for Symfony as a dedicated form type with a clean modal UI. Let users rewrite text using an OpenAI‑compatible API.",
+  "type": "symfony-bundle",
+  "license": "MIT",
+  "authors": [],
+  "autoload": {
+    "psr-4": {
+      "RichBrains\\AITextarea\\": "src/"
+    }
+  },
+  "require": {
+    "php": ">=8.1",
+    "symfony/framework-bundle": "^5.4 || ^6.0 || ^7.0",
+    "symfony/form": "^5.4 || ^6.0 || ^7.0",
+    "symfony/http-client": "^5.4 || ^6.0 || ^7.0",
+    "symfony/twig-bundle": "^5.4 || ^6.0 || ^7.0",
+    "symfony/security-csrf": "^5.4 || ^6.0 || ^7.0",
+    "symfony/asset": "^5.4 || ^6.0 || ^7.0"
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true,
+  "extra": {
+    "branch-alias": {
+      "dev-main": "1.0-dev"
+    }
+  }
+}

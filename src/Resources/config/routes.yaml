@@ -1,0 +1,3 @@
+ai_textarea_bundle:
+  resource: '@AITextareaBundle/Controller/'
+  type: attribute
