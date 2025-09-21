@@ -57,7 +57,7 @@ php bin/console assets:install --symlink --relative
 # If symlinks don’t work (e.g., in multi-container Docker), run without --symlink:
 # php bin/console assets:install
 ```
-##Usage
+## Usage
 In a form type:
 ```bash
 use RichBrains\AITextarea\Form\Type\AITextareaType;
